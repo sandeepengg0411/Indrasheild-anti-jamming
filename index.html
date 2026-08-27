@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IndraShield | Indigenous Anti-Jamming GNSS</title>
+    <meta name="description" content="IndraShield provides indigenous anti-jamming GNSS for defense-grade drone navigation, protecting Indian UAVs from GPS jamming and spoofing with sovereign technology.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-shield-halved"></i> IndraShield
+            </a>
+            <ul class="nav-links">
+                <li><a href="#problem">The Problem</a></li>
+                <li><a href="#solution">Architecture</a></li>
+                <li><a href="#comparison">Advantage</a></li>
+                <li><a href="#timeline">Progress</a></li>
+                <li><a href="#applications">Applications</a></li>
+                <li><a href="#contact" class="btn btn-primary">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-bg">
+            <img src="assets/hero_drone.png" alt="Defense drone flying in dark sky with signal waves" class="hero-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="badge">Sovereign Defense Technology</div>
+                <h1>Indigenous Anti-Jamming GNSS for Defense-Grade Drone Navigation</h1>
+                <p>Protecting Indian UAVs from GPS jamming and spoofing — built with sovereign technology.</p>
+                <div class="hero-actions">
+                    <a href="#solution" class="btn btn-primary">Explore Architecture</a>
+                    <a href="#contact" class="btn btn-secondary">Partner With Us</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- The Problem Section -->
+    <section id="problem" class="section problem-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>The Critical Vulnerability</h2>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="problem-grid">
+                <div class="problem-content">
+                    <p class="lead">Indian UAVs largely depend on single-layer, often imported GNSS receivers with <strong>no real jamming protection.</strong></p>
+                    <p>In contested or high-interference zones—such as border areas, conflict zones, and critical infrastructure—adversaries can easily jam or spoof GPS signals.</p>
+                    <p>This causes drones to lose navigation lock, drift off-course, or crash, representing a critical vulnerability for defense and infrastructure operations.</p>
+                    <div class="callout">
+                        <i class="fa-solid fa-triangle-exclamation"></i>
+                        <span>Most Indian UAV platforms today have zero active jamming resilience.</span>
+                    </div>
+                </div>
+                <div class="problem-image">
+                    <img src="assets/signal_lost.png" alt="Drone losing GPS signal to jamming waves">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Architecture Section -->
+    <section id="solution" class="section architecture-section bg-darker">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>The Solution: 5-Layer Architecture</h2>
+                <p>A fully integrated, real-time interference cancellation pipeline.</p>
+                <div class="divider mx-auto"></div>
+            </div>
+
+            <div class="architecture-flow">
+                <!-- Layer 1 -->
+                <div class="layer-card">
+                    <div class="layer-icon"><i class="fa-solid fa-satellite-dish"></i></div>
+                    <div class="layer-content">
+                        <h3>Layer 1: Phased Array Antenna</h3>
+                        <p>Captures GNSS signals from multiple directions simultaneously, enabling spatial filtering of incoming signals and improving resistance to directional jamming sources.</p>
+                    </div>
+                </div>
+                <div class="flow-arrow"><i class="fa-solid fa-arrow-down"></i></div>
+
+                <!-- Layer 2 -->
+                <div class="layer-card">
+                    <div class="layer-icon"><i class="fa-solid fa-wave-square"></i></div>
+                    <div class="layer-content">
+                        <h3>Layer 2: Adaptive Low Noise Amplifier</h3>
+                        <p>Amplifies weak satellite signals while dynamically adjusting gain to prevent saturation from strong jamming signals nearby.</p>
+                    </div>
+                </div>
+                <div class="flow-arrow"><i class="fa-solid fa-arrow-down"></i></div>
+
+                <!-- Layer 3 -->
+                <div class="layer-card">
+                    <div class="layer-icon"><i class="fa-solid fa-microchip"></i></div>
+                    <div class="layer-content">
+                        <h3>Layer 3: FPGA-based SDR</h3>
+                        <p>The core processing layer — captures raw RF signal data at high speed and feeds it into real-time signal analysis using Software Defined Radio architecture.</p>
+                    </div>
+                </div>
+                <div class="flow-arrow"><i class="fa-solid fa-arrow-down"></i></div>
+
+                <!-- Layer 4 -->
+                <div class="layer-card highlight">
+                    <div class="layer-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                    <div class="layer-content">
+                        <h3>Layer 4: Embedded Signal Processing</h3>
+                        <p>Runs the interference cancellation algorithm. Analyzes the incoming signal, calculates the jamming waveform, and actively subtracts it from the received signal in real time—unlike traditional frequency-hopping approaches.</p>
+                    </div>
+                </div>
+                <div class="flow-arrow"><i class="fa-solid fa-arrow-down"></i></div>
+
+                <!-- Layer 5 -->
+                <div class="layer-card">
+                    <div class="layer-icon"><i class="fa-solid fa-gamepad"></i></div>
+                    <div class="layer-content">
+                        <h3>Layer 5: Flight Controller Integration</h3>
+                        <p>Processes the cleaned signal across multiple frequency bands (GPS + NavIC) and feeds accurate positioning data directly into the drone's flight controller (Cube Orange/ArduPilot-compatible) via AES-256 encrypted MAVLink telemetry.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why It's Different Section -->
+    <section id="comparison" class="section comparison-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Why IndraShield is Different</h2>
+                <div class="divider mx-auto"></div>
+            </div>
+
+            <div class="comparison-grid">
+                <div class="comparison-card traditional">
+                    <div class="card-header">
+                        <h3>Traditional Approach</h3>
+                        <span class="status-badge error">Vulnerable</span>
+                    </div>
+                    <ul class="feature-list">
+                        <li><i class="fa-solid fa-xmark"></i> Frequency-hopping & failover only</li>
+                        <li><i class="fa-solid fa-xmark"></i> Loses lock during sustained attack</li>
+                        <li><i class="fa-solid fa-xmark"></i> Reliant on foreign GPS infrastructure</li>
+                        <li><i class="fa-solid fa-xmark"></i> Hardware susceptible to export controls</li>
+                    </ul>
+                </div>
+                
+                <div class="vs-badge">VS</div>
+
+                <div class="comparison-card indrashield">
+                    <div class="card-header">
+                        <h3>IndraShield Approach</h3>
+                        <span class="status-badge success">Resilient</span>
+                    </div>
+                    <ul class="feature-list">
+                        <li><i class="fa-solid fa-check"></i> Active interference cancellation in real-time</li>
+                        <li><i class="fa-solid fa-check"></i> Calculates & removes jamming signal continuously</li>
+                        <li><i class="fa-solid fa-check"></i> Maintains continuous GNSS lock</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="highlights-grid">
+                <div class="highlight-item">
+                    <div class="highlight-icon"><i class="fa-solid fa-location-crosshairs"></i></div>
+                    <h4>NavIC Integration</h4>
+                    <p>Sovereign positioning independent of foreign GPS infrastructure.</p>
+                </div>
+                <div class="highlight-item">
+                    <div class="highlight-icon"><i class="fa-solid fa-flag"></i></div>
+                    <h4>100% ITAR-Free</h4>
+                    <p>No foreign export-control dependency, fully deployable in sensitive defense applications.</p>
+                </div>
+                <div class="highlight-item">
+                    <div class="highlight-icon"><i class="fa-solid fa-lock"></i></div>
+                    <h4>AES-256 MAVLink</h4>
+                    <p>Secure command and control link protecting critical telemetry data.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Current Development Stage -->
+    <section id="timeline" class="section timeline-section bg-darker">
+        <div class="container">
+            <div class="timeline-container">
+                <div class="timeline-content">
+                    <div class="section-header">
+                        <h2>Current Development Stage</h2>
+                        <div class="divider"></div>
+                    </div>
+                    
+                    <ul class="progress-timeline">
+                        <li class="completed">
+                            <span class="marker"><i class="fa-solid fa-check"></i></span>
+                            <div class="step-info">
+                                <h4>Concept & Architecture</h4>
+                                <p>System design and algorithm validation.</p>
+                            </div>
+                        </li>
+                        <li class="completed">
+                            <span class="marker"><i class="fa-solid fa-check"></i></span>
+                            <div class="step-info">
+                                <h4>Component Procurement</h4>
+                                <p>HackRF One SDR, Raspberry Pi 4B, adaptive LNAs, GPS patch antenna acquired.</p>
+                            </div>
+                        </li>
+                        <li class="in-progress">
+                            <span class="marker"><i class="fa-solid fa-spinner fa-spin"></i></span>
+                            <div class="step-info">
+                                <h4>RF Chain Integration</h4>
+                                <p>Assembling the physical signal path and amplification.</p>
+                            </div>
+                        </li>
+                        <li class="in-progress">
+                            <span class="marker"><i class="fa-solid fa-spinner fa-spin"></i></span>
+                            <div class="step-info">
+                                <h4>Signal Processing Pipeline</h4>
+                                <p>Implementing interference cancellation on embedded hardware.</p>
+                            </div>
+                        </li>
+                        <li class="upcoming">
+                            <span class="marker"><i class="fa-regular fa-circle"></i></span>
+                            <div class="step-info">
+                                <h4>iDEX Demonstration</h4>
+                                <p>Live field testing for defense evaluators.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="timeline-image">
+                    <div class="image-wrapper">
+                        <img src="assets/lab_prototype.png" alt="Hardware prototype on workbench">
+                        <div class="image-caption">Current Prototype Setup</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Applications Section -->
+    <section id="applications" class="section apps-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Deployable Applications</h2>
+                <p>Designed for environments where signal integrity is non-negotiable.</p>
+                <div class="divider mx-auto"></div>
+            </div>
+            
+            <div class="apps-grid">
+                <div class="app-card">
+                    <i class="fa-solid fa-jet-fighter app-icon"></i>
+                    <h3>Defense & Paramilitary UAVs</h3>
+                </div>
+                <div class="app-card">
+                    <i class="fa-solid fa-industry app-icon"></i>
+                    <h3>Critical Infrastructure Surveillance</h3>
+                </div>
+                <div class="app-card">
+                    <i class="fa-solid fa-person-military-pointing app-icon"></i>
+                    <h3>Border Security Drones</h3>
+                </div>
+                <div class="app-card">
+                    <i class="fa-solid fa-helicopter app-icon"></i>
+                    <h3>Commercial UAVs in High-Interference</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Contact Section -->
+    <section id="contact" class="section contact-section bg-darker">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="vision-content">
+                    <div class="section-header">
+                        <h2>Our Vision</h2>
+                        <div class="divider"></div>
+                    </div>
+                    <p class="vision-statement">
+                        Building India's indigenous foundation for secure, jamming-resilient drone navigation — reducing dependency on foreign GNSS protection systems and strengthening the country's defense-tech ecosystem, aligned with Atmanirbhar Bharat and iDEX goals.
+                    </p>
+                    
+                    <div class="founder-note">
+                        <div class="avatar"><i class="fa-solid fa-user-gear"></i></div>
+                        <div class="note-content">
+                            <h4>Built for the Mission</h4>
+                            <p>Founded by a Drone R&D Engineer with specialized background in electronics and communication engineering.</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>Sandeep.engg0411@gmail.com</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+91 9084565808</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <h3>Get in Touch</h3>
+                    <form class="contact-form" action="https://formsubmit.co/ajax/Sandeep.engg0411@gmail.com" method="POST">
+                        <!-- Disables the default captcha for smoother user experience -->
+                        <input type="hidden" name="_captcha" value="false">
+                        
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="Your Work Email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="4" placeholder="How can we collaborate?" required></textarea>
+                        </div>
+                        
+                        <!-- Anti-spam honeypot -->
+                        <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fa-solid fa-shield-halved"></i> IndraShield
+                </div>
+                <div class="footer-copyright">
+                    &copy; 2026 IndraShield Systems. All rights reserved. Made in India.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
